@@ -11,7 +11,8 @@
 # I wrote comments that explained what I did and why I did it. 
 
 
-#3.
+#3. After running describe(), the most important thing I noticed about the dataset that I did not expect when I first loaded it washow big the maximum quantity sold was.
+# It was 9,999 in comparison to the median of only 3. This was very different to what I expected or at least sought normal. THe values just seemed very unrealistic.
 
 
 
